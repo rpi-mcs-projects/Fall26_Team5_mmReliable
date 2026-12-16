@@ -8,7 +8,7 @@ This Project reprdouces figure 11 from the paper "Two beams are better than one:
 The goal is to study how the phase and amplitude
 
 # software requirements
-MATLAB
+MATLAB R2026a
 mmReliable code
 
 # Simulation parameters
@@ -25,6 +25,23 @@ mmReliable code
 - Optimal phase: -40 degrees
 - Optimal amplitude: -3 dB
 - Maximum SNR gain: 1.76 dB
+
+# How to Run
+1. Download the original source code from:
+   https://github.com/ucsdwcsng/mmReliable
+2. Copy the lib folder from the original repository
+   into the same directory as mmReliable_code.m.
+3. Open mmReliable_code.m in MATLAB.
+4. Click Run to execute the entire script.
+
+# Runtime
+approximately 1-2 mins
+
+# Data
+all data are through simulation.
+
+# code 
+The original figure 11 code was provided by the authors. Additional code was added for the sigle antenna comparison, phase and amplitude analysis, and saving simulation results.
 
 # Reference
 Jain et al., "Two Beams Are Better Than One:
